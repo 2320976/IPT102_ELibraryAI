@@ -1,0 +1,11 @@
+node_modules
+**/node_modules
+**/.next
+**/.expo
+android
+.git
+.github
+**/.env
+**/.env.*
+*.md
+docs

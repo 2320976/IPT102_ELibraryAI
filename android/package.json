@@ -1,0 +1,36 @@
+{
+  "name": "quadralib-android",
+  "version": "2.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "lint": "expo lint"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.86.0",
+    "expo": "~58.0.0",
+    "expo-constants": "~58.0.0",
+    "expo-file-system": "~58.0.0",
+    "expo-linking": "~58.0.0",
+    "expo-router": "~58.0.0",
+    "expo-secure-store": "~58.0.0",
+    "expo-sharing": "~58.0.0",
+    "expo-status-bar": "~58.0.0",
+    "lucide-react-native": "^1.87.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.7.0",
+    "react-native-screens": "~4.20.0",
+    "react-native-svg": "15.16.0",
+    "react-native-url-polyfill": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.0",
+    "babel-preset-expo": "~58.0.0",
+    "eslint": "^9.39.1",
+    "eslint-config-expo": "~58.0.0",
+    "typescript": "~5.9.3"
+  }
+}

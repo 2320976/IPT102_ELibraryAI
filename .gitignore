@@ -1,0 +1,23 @@
+node_modules/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Web
+web/.next/
+web/out/
+
+# Android (Expo)
+android/.expo/
+android/dist/
+android/.gradle/
+android/build/
+*.apk
+.idea/
+
+# AI tooling (keep out of repo)
+.claude/
+CLAUDE.md
+.agents/
+skills-lock.json
